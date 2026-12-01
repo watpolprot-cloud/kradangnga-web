@@ -6,11 +6,11 @@ KD.instagramFeed = {
  "profile": {
   "name": "คณะสีกระดังงา โรงเรียนพรตพิทยพยัต",
   "bio": null,
-  "followers": 679,
+  "followers": 680,
   "following": null,
   "posts": 54,
   "avatar": "assets/img/instagram/avatar.jpg",
-  "day": "2026-11-30"
+  "day": "2026-12-01"
  },
  "posts": [
   {
@@ -45,7 +45,7 @@ KD.instagramFeed = {
    "cw": 960,
    "ch": 1200,
    "alt": "",
-   "likes": 25,
+   "likes": 26,
    "comments": 0
   },
   {
@@ -116,7 +116,7 @@ KD.instagramFeed = {
    "cw": 960,
    "ch": 960,
    "alt": "",
-   "likes": 21,
+   "likes": 22,
    "comments": 0
   },
   {
@@ -367,5 +367,5 @@ KD.instagramFeed = {
  ],
  "qr": 1,
  "via": "embed",
- "updated": "2026-11-30T05:10+07:00"
+ "updated": "2026-12-01T18:53+07:00"
 };
