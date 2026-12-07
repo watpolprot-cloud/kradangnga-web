@@ -10,7 +10,7 @@ KD.instagramFeed = {
   "following": null,
   "posts": 54,
   "avatar": "assets/img/instagram/avatar.jpg",
-  "day": "2026-12-07"
+  "day": "2026-12-08"
  },
  "posts": [
   {
@@ -367,5 +367,5 @@ KD.instagramFeed = {
  ],
  "qr": 1,
  "via": "embed",
- "updated": "2026-12-07T05:23+07:00"
+ "updated": "2026-12-08T00:01+07:00"
 };
