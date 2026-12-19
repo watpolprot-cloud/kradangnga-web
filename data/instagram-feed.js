@@ -6,11 +6,11 @@ KD.instagramFeed = {
  "profile": {
   "name": "คณะสีกระดังงา โรงเรียนพรตพิทยพยัต",
   "bio": null,
-  "followers": 666,
+  "followers": 664,
   "following": null,
   "posts": 54,
   "avatar": "assets/img/instagram/avatar.jpg",
-  "day": "2026-12-19"
+  "day": "2026-12-20"
  },
  "posts": [
   {
@@ -367,5 +367,5 @@ KD.instagramFeed = {
  ],
  "qr": 1,
  "via": "embed",
- "updated": "2026-12-19T09:13+07:00"
+ "updated": "2026-12-20T02:07+07:00"
 };
