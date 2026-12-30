@@ -7,7 +7,7 @@ KD.tiktokFeed = {
   "name": "สีเขียว(กระดังงา)- พรตพิทยพยัต",
   "bio": "คณะสีกระดังงา (เขียว) 🟢โรงเรียนพรตพิทยพยัต 💛💜",
   "followers": 1067,
-  "likes": 70325,
+  "likes": 70334,
   "videos": 26,
   "avatar": "assets/img/tiktok/avatar.jpg"
  },
@@ -36,9 +36,9 @@ KD.tiktokFeed = {
    "ts": 1794664582,
    "dur": 29,
    "views": 61300,
-   "likes": 9460,
+   "likes": 9462,
    "comments": 46,
-   "shares": 1523,
+   "shares": 1524,
    "music": "original sound - Parakan Fharr",
    "cover": "assets/img/tiktok/7708025654633057544.jpg",
    "cw": 480,
@@ -51,8 +51,8 @@ KD.tiktokFeed = {
    "date": "2026-11-11",
    "ts": 1794365961,
    "dur": 21,
-   "views": 4155,
-   "likes": 241,
+   "views": 4156,
+   "likes": 242,
    "comments": 2,
    "shares": 22,
    "music": "เสียงต้นฉบับ - สีเขียว(กระดังงา)- พรตพิทยพยัต",
@@ -67,8 +67,8 @@ KD.tiktokFeed = {
    "date": "2026-11-05",
    "ts": 1793844458,
    "dur": 12,
-   "views": 83500,
-   "likes": 8548,
+   "views": 83600,
+   "likes": 8552,
    "comments": 7,
    "shares": 962,
    "music": "เสียงต้นฉบับ - สีเขียว(กระดังงา)- พรตพิทยพยัต",
@@ -99,8 +99,8 @@ KD.tiktokFeed = {
    "date": "2026-10-28",
    "ts": 1793200635,
    "dur": 18,
-   "views": 7606,
-   "likes": 425,
+   "views": 7612,
+   "likes": 426,
    "comments": 4,
    "shares": 126,
    "music": "เสียงต้นฉบับ - สีเขียว(กระดังงา)- พรตพิทยพยัต",
@@ -365,5 +365,5 @@ KD.tiktokFeed = {
    "ch": 480
   }
  ],
- "updated": "2026-12-30T01:39+07:00"
+ "updated": "2026-12-30T10:19+07:00"
 };
